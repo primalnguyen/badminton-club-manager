@@ -3,7 +3,7 @@
 ## Week 0 - Setup
 - [ ] Both humans clone the repo and run `npm install && npm run dev`
 - [ ] Friend: give GPT this repo link + AGENTS.md, ask it to explain the project back
-- [ ] Decide game name (working title: Badminton Manager)
+- [x] Decide game name: Badminton Club Manager
 
 ## Week 1 - Data & screens
 - [ ] `src/types.ts`: Player, Club, Tournament, Match, GameState (joint PR)
