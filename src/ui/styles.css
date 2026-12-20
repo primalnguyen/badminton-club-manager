@@ -1,2 +1,11 @@
-body { font-family: system-ui, sans-serif; margin: 0; background: #0f172a; color: #f8fafc; }
+:root {
+  --bg: #070b14;
+  --panel: #0d1526;
+  --neon-cyan: #22d3ee;
+  --neon-lime: #a3e635;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+}
+body { font-family: system-ui, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
 .app { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+h1 { color: var(--neon-cyan); text-shadow: 0 0 18px rgba(34,211,238,.45); }
