@@ -1,4 +1,4 @@
-# Badminton Manager (working title)
+# Badminton Club Manager
 
 Football Manager-style club management, but badminton. You run a pro club.
 Player base: 2000-2026, Vietnamese players included. FIFA-style ratings:
