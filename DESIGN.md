@@ -48,3 +48,11 @@ Started 2026-12-21. Dong + friend vibe-coding with Muse (lead/teacher) and GPT (
 
 17. **Name: "Badminton Club Manager" is working title only** (decided 2026-12-26). Two other products already use the exact name (IncubusLab mobile management game, same genre; club-organizer tool on Product Hunt 13 Dec 2026). Keep it internally so repo/design/kickoff don't churn; pick a distinct public name before title screens/UI branding/store page/SEO. Brainstorm scheduled for next session.
 18. **Public name locked: Smash Manager** (2026-12-26, Dong's pick over Feather Empire/Shuttle Empire/Rally Empire). No game found using exact name; generic for search vs SMASH Badminton app, so use subtitle "Smash Manager — Badminton Club Tycoon" in store/SEO contexts. Repo/working title stays badminton-club-manager internally.
+19. **Card + gameplay art: flat vector chibi** (Q17 resolved 2026-12-26). Dong rejected realistic/stylized AI card art as "AI slop" and typography-only cards; he wants AI art with chibi characters featured in auto-battler gameplay. Chose A flat vector chibi (bold outlines, cel shading, dark arena neon) over 3D toy and anime chibi. Original chibi characters evoking era/kit/style; real names/ratings as data; no BWF asset copying.
+20. **Court view: angled top-down** (Q19, 2026-12-26, Dong overrode side-view recommendation). All doubles positioning/chemistry visible; accept harder animation/depth sorting.
+21. **Match presentation: highlight points only** (Q20, 2026-12-26). Animate game points/long rallies/smashes; fast-forward rest with score ticker (~60-90s/match).
+22. **Launch roster: 120 cards** (Q22, 2026-12-26) incl. era variants and Vietnamese players.
+23. **Rarity: 4 tiers Bronze/Silver/Gold/Legend** (Q23, 2026-12-26, Dong overrode 5-tier Prime Icon).
+24. **Upgrading: training XP levels** (Q24, 2026-12-26, Dong overrode duplicate-merge). No duplicates needed to upgrade.
+25. **Duplicates become training XP items** (Q25, 2026-12-26), XP by rarity.
+26. **Platform: web first, mobile-friendly portrait browser game** (Q26, 2026-12-26). App wrap later if traction.
